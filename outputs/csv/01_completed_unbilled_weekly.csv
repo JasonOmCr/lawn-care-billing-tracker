@@ -1,0 +1,13 @@
+service_week_start,customer_id,customer_name,customer_type,billing_frequency,property_id,property_label,unbilled_visit_count,visit_dates,unbilled_base_amount,unbilled_extras_amount,total_unbilled_amount,extra_service_notes
+2026-06-08,10,Trevor Brooks,residential,per_visit,16,Main Residence,1,2026-06-10,65.0,0.0,65.0,
+2026-06-15,15,Claire Beaumont,residential,weekly,21,Main Residence,1,2026-06-19,90.0,0.0,90.0,
+2026-06-15,5,Elena Vance,residential,weekly,10,Rental Duplex,1,2026-06-19,75.0,0.0,75.0,
+2026-06-15,9,Hannah Lindqvist,residential,per_visit,15,Main Residence,1,2026-06-17,70.0,0.0,70.0,
+2026-06-22,4,Summit Veterinary Clinic,commercial,monthly,8,Clinic & Dog Run,1,2026-06-25,160.0,0.0,160.0,
+2026-06-22,5,Elena Vance,residential,weekly,9,Main Residence,1,2026-06-22,95.0,45.0,140.0,Mid-summer shrub shaping & bed edging
+2026-06-22,1,Oakridge Business Park,commercial,monthly,3,West Parking Perimeter,1,2026-06-25,140.0,0.0,140.0,
+2026-06-22,2,Meadowbrook HOA,commercial,monthly,6,Main Entryway,1,2026-06-26,135.0,0.0,135.0,
+2026-06-22,6,Marcus Holloway,residential,weekly,11,Primary Home,1,2026-06-23,90.0,0.0,90.0,
+2026-06-22,11,Sofia Alvarez,residential,weekly,17,Main Residence,1,2026-06-25,85.0,0.0,85.0,
+2026-06-22,18,Arthur Pendelton,residential,per_visit,24,Main Residence,1,2026-06-27,80.0,0.0,80.0,
+2026-06-22,7,Priya Patel,residential,weekly,13,Main Residence,1,2026-06-22,75.0,0.0,75.0,

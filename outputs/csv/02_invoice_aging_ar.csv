@@ -1,0 +1,21 @@
+invoice_id,invoice_number,customer_id,customer_name,customer_type,preferred_payment_method,invoice_date,due_date,invoice_status,invoice_total,amount_paid,balance_due,payment_count,last_payment_date,days_past_due,aging_bucket,as_of_date
+4,INV-2026-0004,10,Trevor Brooks,residential,cash,2026-05-06,2026-05-16,unpaid,65.0,0.0,65.0,0,,44,30+ Days Past Due,2026-06-29
+2,INV-2026-0002,8,Daniel Kowalski,residential,check,2026-05-09,2026-05-19,unpaid,80.0,0.0,80.0,0,,41,30+ Days Past Due,2026-06-29
+16,INV-2026-0016,5,Elena Vance,residential,zelle,2026-05-16,2026-05-26,unpaid,75.0,0.0,75.0,0,,34,30+ Days Past Due,2026-06-29
+26,INV-2026-0026,6,Marcus Holloway,residential,zelle,2026-05-23,2026-06-02,partial,170.0,102.0,68.0,2,2026-06-06,27,16-30 Days Past Due,2026-06-29
+36,INV-2026-0036,11,Sofia Alvarez,residential,zelle,2026-05-30,2026-06-09,unpaid,85.0,0.0,85.0,0,,20,16-30 Days Past Due,2026-06-29
+30,INV-2026-0030,8,Daniel Kowalski,residential,check,2026-05-30,2026-06-09,unpaid,80.0,0.0,80.0,0,,20,16-30 Days Past Due,2026-06-29
+38,INV-2026-0038,2,Meadowbrook HOA,commercial,check,2026-05-31,2026-06-15,partial,2115.0,1480.5,634.5,2,2026-06-14,14,1-15 Days Past Due,2026-06-29
+37,INV-2026-0037,12,Graham Whitaker,residential,check,2026-05-31,2026-06-15,unpaid,380.0,0.0,380.0,0,,14,1-15 Days Past Due,2026-06-29
+43,INV-2026-0043,7,Priya Patel,residential,card,2026-06-06,2026-06-16,unpaid,75.0,0.0,75.0,0,,13,1-15 Days Past Due,2026-06-29
+50,INV-2026-0050,5,Elena Vance,residential,zelle,2026-06-13,2026-06-23,partial,95.0,47.5,47.5,1,2026-06-15,6,1-15 Days Past Due,2026-06-29
+70,INV-2026-0070,2,Meadowbrook HOA,commercial,check,2026-06-27,2026-07-12,unpaid,1970.0,0.0,1970.0,0,,0,Current,2026-06-29
+69,INV-2026-0069,1,Oakridge Business Park,commercial,check,2026-06-27,2026-07-12,partial,2100.0,1050.0,1050.0,1,2026-06-29,0,Current,2026-06-29
+72,INV-2026-0072,3,Riverbend Dental Plaza,commercial,card,2026-06-27,2026-07-12,unpaid,700.0,0.0,700.0,0,,0,Current,2026-06-29
+64,INV-2026-0064,4,Summit Veterinary Clinic,commercial,card,2026-06-27,2026-07-12,unpaid,545.0,0.0,545.0,0,,0,Current,2026-06-29
+76,INV-2026-0076,12,Graham Whitaker,residential,check,2026-06-27,2026-07-12,unpaid,285.0,0.0,285.0,0,,0,Current,2026-06-29
+68,INV-2026-0068,17,Tessa Callahan,residential,check,2026-06-27,2026-07-12,unpaid,200.0,0.0,200.0,0,,0,Current,2026-06-29
+66,INV-2026-0066,6,Marcus Holloway,residential,zelle,2026-06-20,2026-06-30,unpaid,170.0,0.0,170.0,0,,0,Current,2026-06-29
+62,INV-2026-0062,8,Daniel Kowalski,residential,check,2026-06-20,2026-06-30,unpaid,135.0,0.0,135.0,0,,0,Current,2026-06-29
+61,INV-2026-0061,7,Priya Patel,residential,card,2026-06-20,2026-06-30,unpaid,75.0,0.0,75.0,0,,0,Current,2026-06-29
+67,INV-2026-0067,13,Naomi Okafor,residential,card,2026-06-19,2026-06-29,unpaid,70.0,0.0,70.0,0,,0,Current,2026-06-29

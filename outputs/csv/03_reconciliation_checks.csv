@@ -1,0 +1,6 @@
+check_id,check_name,status,exception_count,variance_amount,details
+CHECK_1,Revenue Tie-Out (Completed = Billed + Unbilled),PASS,0,0.0,Completed=$19200.00; Billed=$17995.00 + Unbilled=$1205.00; RowMathErr=0; VoidLinks=0
+CHECK_2,Invoice-to-Visit Tie-Out (Non-Void Invoices),PASS,0,0.0,Verified 78 non-void invoices; mismatched=0
+CHECK_3,No Billing Non-Completed Work (Skipped/Canceled),PASS,0,0.0,Skipped/canceled visits with invoice or non-zero amount=0
+CHECK_4,Payment-to-Status Integrity (Paid/Partial/Unpaid/Void),PASS,0,0.0,Verified 79 invoices against payment sums; status mismatches=0
+CHECK_5,Customer Consistency (Visit Property = Invoice Customer),PASS,0,0.0,Cross-customer visit-to-invoice mismatches=0
